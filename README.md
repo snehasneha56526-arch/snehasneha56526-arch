@@ -1,108 +1,123 @@
-## Hi there 👋
+“Greetings, fair wanderer! 👋”
 
 <div align="center">
-
-<img src="profile-banner.gif" width="100%" alt="Animated falling flowers banner"/>
-
-<br>
-
-# 🌸 Keshaverthney.S
-
-### Final-year B.Tech Student | Artificial Intelligence & Data Science
-
-*Aspiring AI/ML and Python Developer*
-
-✧ Learning • Creating • Growing ✧
-
+  <img src="profile-banner.gif" width="100%" alt="Animated flower banner"/>
 </div>
 
+<h1 align="center">Hi there! 👋 I'm Keshaverthney.S</h1>
+
+<h3 align="center">
+  Final-year B.Tech Student | Artificial Intelligence & Data Science
+</h3>
+
+<p align="center">
+  An aspiring AI/ML and Python developer who loves building practical projects and exploring technology.
+</p>
+
 ---
 
-## 🎀 About Me
+## 🌷 About Me
 
-Hello! I'm an aspiring AI/ML and Python developer who loves exploring technology and building practical projects.
-
-- 🎓 Final-year B.Tech student in AI & Data Science.
-- 💻 Interested in Artificial Intelligence, Machine Learning and Python.
+- 🎓 Final-year B.Tech student in Artificial Intelligence & Data Science.
+- 💻 Interested in Python Development, AI & Machine Learning.
+- 📊 Enjoy working with data, analysing patterns and building practical solutions.
 - 🌱 Currently exploring Deep Learning, Generative AI and Full Stack Development.
-- ✨ I enjoy turning ideas into real-world projects.
 
 ---
 
-## 🧁 Technical Skills
+## 💻 Technical Skills
 
-### 💻 Programming Languages
+### 🐍 Programming Languages
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python" height="45" alt="Python"/>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
 
 ### 🌐 Web Technologies
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,flask,django" height="45" alt="HTML, Flask and Django"/>
-  <img src="https://img.shields.io/badge/Jinja2-B41717?style=for-the-badge&logo=jinja&logoColor=white" height="28" alt="Jinja2"/>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jinja2-B41717?style=for-the-badge&logo=jinja&logoColor=white"/>
 </p>
 
 ### 📚 Libraries & Frameworks
+
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 </p>
 
+### 📊 Data Handling & Analysis
+
+<p>
+  <img src="https://img.shields.io/badge/CSV%20Files-217346?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Data%20Cleaning-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Data%20Preprocessing-9370DB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/EDA-DDA0DD?style=for-the-badge"/>
+</p>
+
+- Handling and analysing CSV files
+- Data cleaning and preparation
+- Data preprocessing
+- Exploratory Data Analysis (EDA)
+
+### ⚙️ Automation
+
+<p>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+</p>
+
 ### 🛠️ Tools & Platforms
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postman,vscode,git,github" height="45" alt="Postman, VS Code, Git and GitHub"/>
+<p>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
 ---
 
-## 🌷 Featured Project
+## 🚀 Featured Project
 
-### 🚦 FlowCast — Smart Traffic Flow Prediction System
+### 🌦️ FlowCast – Smart Traffic Flow Prediction System
 
-A machine learning project designed to predict traffic flow and explore intelligent traffic management.
+A Python-based project focused on traffic flow prediction using machine learning.
 
-<p align="left">
-  <a href="https://github.com/snehasneha56526-arch/Flowcast">
-    <img src="https://img.shields.io/badge/VIEW_PROJECT-DBB6E8?style=for-the-badge&logo=github&logoColor=white" alt="View FlowCast project"/>
+🔗 [View FlowCast on GitHub](https://github.com/snehasneha56526-arch/Flowcast)
+
+---
+
+## 🌱 Currently Learning
+
+- Deep Learning
+- Generative AI
+- Advanced Machine Learning
+- Full Stack Development
+- Workflow Automation
+
+---
+
+## 📫 Connect With Me
+
+<p>
+  <a href="https://www.linkedin.com/in/keshaverthney-s-b68077379">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:snehasneha565@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-## 🌱 Currently Exploring
-
-- Deep Learning
-- Generative AI
-- Full Stack Development
-- Practical AI/ML applications
-
----
-
-## 💌 Let's Connect
-
 <div align="center">
-
-<a href="https://www.linkedin.com/in/keshaverthney-s-b68077379">
-  <img src="https://img.shields.io/badge/LinkedIn-F8DCEB?style=for-the-badge&logo=linkedin&logoColor=9B527A" alt="LinkedIn"/>
-</a>
-
-<a href="https://github.com/snehasneha56526-arch">
-  <img src="https://img.shields.io/badge/GitHub-E8DDF5?style=for-the-badge&logo=github&logoColor=75518A" alt="GitHub"/>
-</a>
-
-<br><br>
-
-📧 **snehasneha565@gmail.com**
-
----
-
-*“Growing through curiosity, one project at a time.”* 🌸
-
+  💗 Thanks for visiting my profile! 💗
 </div>
+
 
 
 
