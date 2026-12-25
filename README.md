@@ -45,10 +45,10 @@ Hello! I'm an aspiring AI/ML and Python developer who loves exploring technology
 </p>
 
 ### 📚 Libraries & Frameworks
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=pandas,sklearn" height="45" alt="Pandas and Scikit-learn"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="28" alt="NumPy"/>
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 </p>
 
 ### 🛠️ Tools & Platforms
