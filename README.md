@@ -67,8 +67,11 @@
 ### ⚙️ Automation
 
 <p>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="45" alt="n8n logo"/>
+  <br/>
+  **n8n**
 </p>
+
 
 ### 🛠️ Tools & Platforms
 
