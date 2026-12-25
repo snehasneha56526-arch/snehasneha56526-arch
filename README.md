@@ -4,7 +4,9 @@
   <img src="profile-banner.gif" width="100%" alt="Animated flower banner"/>
 </div>
 
-<h1 align="center">Hi there! 👋 I'm Keshaverthney.S</h1>
+<h1 align="center">Greetings, fair wanderer! 👋</h1>
+
+<h2 align="center">I'm Keshaverthney.S</h2>
 
 <h3 align="center">
   Final-year B.Tech Student | Artificial Intelligence & Data Science
@@ -19,7 +21,7 @@
 ## 🌷 About Me
 
 - 🎓 Final-year B.Tech student in Artificial Intelligence & Data Science.
-- 💻 Interested in Python Development, AI & Machine Learning.
+- 💻 Interested in Python Development, AI and Machine Learning.
 - 📊 Enjoy working with data, analysing patterns and building practical solutions.
 - 🌱 Currently exploring Deep Learning, Generative AI and Full Stack Development.
 
@@ -64,13 +66,11 @@
 - Data preprocessing
 - Exploratory Data Analysis (EDA)
 
-
 ### ⚙️ Automation
 
 <p>
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
 </p>
-
 
 ### 🛠️ Tools & Platforms
 
@@ -105,20 +105,24 @@ A Python-based project focused on traffic flow prediction using machine learning
 
 ## 📫 Connect With Me
 
-<p>
+<p align="left">
   <a href="https://www.linkedin.com/in/keshaverthney-s-b68077379">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:snehasneha565@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
+  <a href="https://www.instagram.com/sneha_cae/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
 <div align="center">
-  💗 Thanks for visiting my profile! 💗
+  💗 Thanks for visiting my profile, fair wanderer! 💗
 </div>
+
 
 
 
