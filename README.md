@@ -24,21 +24,40 @@ Hello! I'm an aspiring AI/ML and Python developer who loves exploring technology
 
 - 🎓 Final-year B.Tech student in AI & Data Science.
 - 💻 Interested in Artificial Intelligence, Machine Learning and Python.
-- 🌱 Currently learning Deep Learning, Generative AI and Full Stack Development.
+- 🌱 Currently exploring Deep Learning, Generative AI and Full Stack Development.
 - ✨ I enjoy turning ideas into real-world projects.
+
+---
 
 ## 🧁 Technical Skills
 
-<div align="center">
+### 💻 Programming Languages
 
-![Python](https://img.shields.io/badge/Python-FFE0EB?style=for-the-badge&logo=python&logoColor=9B527A)
-![HTML](https://img.shields.io/badge/HTML-FADADD?style=for-the-badge&logo=html5&logoColor=9B527A)
-![Pandas](https://img.shields.io/badge/Pandas-E8DDF5?style=for-the-badge&logo=pandas&logoColor=75518A)
-![NumPy](https://img.shields.io/badge/NumPy-E4D7F5?style=for-the-badge&logo=numpy&logoColor=75518A)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-FCE4EC?style=for-the-badge&logo=scikitlearn&logoColor=9B527A)
-![XGBoost](https://img.shields.io/badge/XGBoost-F3E5F5?style=for-the-badge)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" height="45" alt="Python"/>
+</p>
 
-</div>
+### 🌐 Web Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,flask,django" height="45" alt="HTML, Flask and Django"/>
+  <img src="https://img.shields.io/badge/Jinja2-B41717?style=for-the-badge&logo=jinja&logoColor=white" height="28" alt="Jinja2"/>
+</p>
+
+### 📚 Libraries & Frameworks
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pandas,sklearn" height="45" alt="Pandas and Scikit-learn"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="28" alt="NumPy"/>
+</p>
+
+### 🛠️ Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postman,vscode,git,github" height="45" alt="Postman, VS Code, Git and GitHub"/>
+</p>
+
+---
 
 ## 🌷 Featured Project
 
@@ -46,7 +65,13 @@ Hello! I'm an aspiring AI/ML and Python developer who loves exploring technology
 
 A machine learning project designed to predict traffic flow and explore intelligent traffic management.
 
-[<img src="https://img.shields.io/badge/VIEW_PROJECT-DBB6E8?style=for-the-badge&logo=github&logoColor=white">](https://github.com/snehasneha56526-arch/Flowcast)
+<p align="left">
+  <a href="https://github.com/snehasneha56526-arch/Flowcast">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-DBB6E8?style=for-the-badge&logo=github&logoColor=white" alt="View FlowCast project"/>
+  </a>
+</p>
+
+---
 
 ## 🌱 Currently Exploring
 
@@ -55,13 +80,21 @@ A machine learning project designed to predict traffic flow and explore intellig
 - Full Stack Development
 - Practical AI/ML applications
 
+---
+
 ## 💌 Let's Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-F8DCEB?style=for-the-badge&logo=linkedin&logoColor=9B527A)](https://www.linkedin.com/in/keshaverthney-s-b68077379)
+<a href="https://www.linkedin.com/in/keshaverthney-s-b68077379">
+  <img src="https://img.shields.io/badge/LinkedIn-F8DCEB?style=for-the-badge&logo=linkedin&logoColor=9B527A" alt="LinkedIn"/>
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-E8DDF5?style=for-the-badge&logo=github&logoColor=75518A)](https://github.com/snehasneha56526-arch)
+<a href="https://github.com/snehasneha56526-arch">
+  <img src="https://img.shields.io/badge/GitHub-E8DDF5?style=for-the-badge&logo=github&logoColor=75518A" alt="GitHub"/>
+</a>
+
+<br><br>
 
 📧 **snehasneha565@gmail.com**
 
@@ -70,6 +103,7 @@ A machine learning project designed to predict traffic flow and explore intellig
 *“Growing through curiosity, one project at a time.”* 🌸
 
 </div>
+
 
 
 <!--
